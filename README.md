@@ -24,6 +24,12 @@ AI coding assistants should read [AGENTS.md](AGENTS.md), then the context docume
 | [Implementation plan](docs/09-implementation-plan.md) | Incremental milestones and meaningful verification |
 | [Sources](docs/10-sources.md) | External references, verified lessons, limits of evidence |
 | [Worked scenarios](docs/11-worked-scenarios.md) | Synthetic examples and expected behavior |
+| [Conversation coverage](docs/12-conversation-coverage.md) | Turn-by-turn audit of source requirements and their dispositions |
+| [Runbook catalog and templates](docs/13-runbook-catalog-and-templates.md) | Illustrative standards catalog, profile, metrics, and dashboard templates |
+| [Agent roles and prompts](docs/14-agent-roles-and-prompts.md) | Prompt contracts for each agent role, including refinement |
+| [HTML design specification](docs/15-html-design-specification.md) | Detailed report layout, components, and interactions |
+| [Evaluation and evolution](docs/16-evaluation-and-evolution.md) | Evaluation targets, regression testing, future roadmap |
+| [Runtime and orchestration](docs/17-runtime-and-orchestration.md) | Runtime choices and reference control flow |
 
 ## Intended user journey
 
