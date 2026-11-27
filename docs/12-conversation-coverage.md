@@ -76,7 +76,7 @@ This is a topic-by-topic audit of the owner's source design discussion; its URL 
 
 **Assistant response:** Propose an internal-engineering-portal layout, standalone interactive HTML, eight sections, a selectable architecture graph, a dependency table, a failure-mode explorer, domain status, expandable evidence, and three reading depths. Generate structured data first, then render with Python/Jinja2. Terminal edits update assessment data and rerender HTML. The answer also referenced a synthetic standalone prototype attachment.
 
-**Disposition:** The textual description and inline layout/diagram content were read. The attached HTML file was not recovered, so exact prototype behavior and pixels cannot be claimed. [HTML specification](15-html-design-specification.md) distinguishes recovered visual cues from new implementation defaults.
+**Disposition:** The textual description and inline layout/diagram content were read. The attached HTML file was not recovered, so exact prototype behavior and pixels cannot be claimed. [HTML specification](15-html-design-specification.md) distinguishes recovered visual cues from new implementation defaults. Every inline diagram and mockup in the discussion is reconstructed in [conversation diagrams](18-conversation-diagrams.md).
 
 ## Detailed gap audit of the first documentation version
 
@@ -103,3 +103,5 @@ This is a topic-by-topic audit of the owner's source design discussion; its URL 
 | Remaining 14 linked references | Listed but unread | Additional research notes in document 10 |
 
 This is coverage of substantive requirements, reasoning, examples, and alternatives—not a raw transcript or a claim that every earlier suggestion remains active. [Data contracts](04-data-contracts.md) remain the baseline for schema/enums; examples must adapt to them rather than introduce competing models.
+
+All diagrams and visual mockups from every turn, not only U8, are reconstructed with their status in [conversation diagrams](18-conversation-diagrams.md).

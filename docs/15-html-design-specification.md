@@ -1,6 +1,6 @@
 # Detailed standalone HTML design specification
 
-Read [Report design](07-report-design.md) for the required content and rendering invariants. This companion restores detail from the source's inline mockup and turns it into an implementable visual/interaction specification. The downloadable prototype was not recovered. No claim is made that this document reproduces or tests that attachment.
+Read [Report design](07-report-design.md) for the required content and rendering invariants. This companion restores detail from the source's inline mockup and turns it into an implementable visual/interaction specification. The downloadable prototype was not recovered. No claim is made that this document reproduces or tests that attachment. The inline layout preview, architecture graph, failure-mode explorer, scorecard, and findings explorer are reconstructed as D31–D36 in [conversation diagrams](18-conversation-diagrams.md).
 
 ## Recovered visual direction
 

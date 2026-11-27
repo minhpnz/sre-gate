@@ -30,6 +30,7 @@ AI coding assistants should read [AGENTS.md](AGENTS.md), then the context docume
 | [HTML design specification](docs/15-html-design-specification.md) | Detailed report layout, components, and interactions |
 | [Evaluation and evolution](docs/16-evaluation-and-evolution.md) | Evaluation targets, regression testing, future roadmap |
 | [Runtime and orchestration](docs/17-runtime-and-orchestration.md) | Runtime choices and reference control flow |
+| [Conversation diagrams](docs/18-conversation-diagrams.md) | Every diagram and visual mockup from the source discussion, as Mermaid and text, with current/superseded status |
 
 ## Intended user journey
 
